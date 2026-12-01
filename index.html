@@ -1964,5 +1964,20 @@ setInterval(load,300000);
 
 })();
 </script>
+<style>
+/* Desktop: same white-background blending as mobile */
+@media (min-width: 681px) {
+  .product {
+    background: linear-gradient(180deg,#e1e9dd 0%,#d5e1d3 35%,#9eaf9f 68%,#293f32 100%) !important;
+  }
+  .product .photo {
+    background: transparent !important;
+    mix-blend-mode: multiply !important;
+    object-fit: contain !important;
+    transform: none !important;
+  }
+  .product:hover .photo { transform: scale(1.03) !important; }
+}
+</style>
 </body>
 </html>
